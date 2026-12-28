@@ -1,7 +1,7 @@
 {
   "name": "USD Coin",
   "symbol": "USDC",
-  "description": "USDC-style mintable stablecoin token (USDC clone — not Circle's official contract).",
+  "description": "USDC-style mintable stablecoin token (USDC clone - not Circle's official contract).",
   "image": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/usdc.png",
   "external_url": "https://www.circle.com/usdc",
   "attributes": [
