@@ -1,0 +1,22 @@
+{
+  "name": "Wrapped BTC",
+  "symbol": "WBTC",
+  "description": "Wrapped-BTC-style mintable token (BTC clone — not native Bitcoin and not the official WBTC contract).",
+  "image": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/wbtc.png",
+  "external_url": "https://bitcoin.org",
+  "attributes": [
+    {
+      "trait_type": "standard",
+      "value": "SPL"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/wbtc.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

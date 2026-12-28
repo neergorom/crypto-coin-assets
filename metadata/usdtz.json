@@ -1,0 +1,22 @@
+{
+  "name": "USDTz",
+  "symbol": "USDTz",
+  "description": "USDTz-style mintable stablecoin token (clone — not the official USDTz contract).",
+  "image": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/usdtz.png",
+  "external_url": "https://usdt-z.cloud",
+  "attributes": [
+    {
+      "trait_type": "standard",
+      "value": "SPL"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/usdtz.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
