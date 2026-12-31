@@ -1,0 +1,22 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT\u200b",
+  "description": "USDT-style mintable stablecoin token (USDT clone - not Tether's official contract).",
+  "image": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/usdt.png",
+  "external_url": "https://tether.to",
+  "attributes": [
+    {
+      "trait_type": "standard",
+      "value": "SPL"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/neergorom/crypto-coin-assets/main/tokens/usdt.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
